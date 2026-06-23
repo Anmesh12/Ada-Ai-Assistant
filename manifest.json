@@ -1,0 +1,15 @@
+{
+  "name": "Ada Voice AI",
+  "short_name": "Ada Voice",
+  "start_url": "https://ais-dev-3actcr4fcvopmmqnybmh2p-955213234259.asia-east1.run.app/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://www.vecteezy.com/png/46435654-illustration-of-a-cute-little-girl-with-a-smile-on-her-face",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
